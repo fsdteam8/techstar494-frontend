@@ -1,0 +1,40 @@
+import { Banner } from "@/components/shared/legalSection/Banner";
+import { RichText } from "@/components/shared/legalSection/RichText";
+import FaqComponent from "@/components/shared/section/Faq/FAQComponent";
+
+export default function page() {
+  return (
+    <div className="bg-[#F9FAFC]">
+      {/* banner section */}
+      <Banner
+        title="Terms and Conditions"
+        description="The Ground Rules - Everything You Need to Know Before Shopping with Us"
+        image="/conditionTwo.png"
+      />
+
+      {/* Rich Text Section */}
+      <div className="py-10 md:py-16 lg:py-[94px]">
+        <h2 className="leading-[120%] text-center text-[20px] md:text-[36px] font-semibold mb-5 md:mb-8 text-[#6B46C1]">
+          Terms and Conditions
+        </h2>
+
+        {/* line  */}
+        <div className="flex items-center justify-center gap-2 mb-10">
+          {/* Left bar */}
+          <div className="w-[12px] h-[4px] bg-[#D1C6EC] opacity-30" />
+
+          {/* Center bar */}
+          <div className="w-[40px] h-[4px] bg-[#6B46C1]" />
+
+          {/* Right bar */}
+          <div className="w-[12px] h-[4px] bg-[#D1C6EC] opacity-30" />
+        </div>
+
+        <RichText type="terms-conditions" />
+      </div>
+
+      {/* FAQ secition */}
+      <FaqComponent />
+    </div>
+  );
+}
